@@ -228,21 +228,21 @@ def render() -> str:
   <rect x="698" y="239" width="8" height="8" rx="2" fill="#FFC857"/>
 
   <line x1="38" y1="268" x2="922" y2="268" stroke="#FFFFFF" stroke-opacity="0.08"/>
-  <text x="38" y="291" fill="#F7F4FF" font-size="12" font-weight="700" letter-spacing="1.8">WORKSHOP COMPANIONS</text>
-  <text x="922" y="291" fill="#8290B8" font-size="10" text-anchor="end">WEEKLY BRIGHTNESS IS NORMALIZED PER COMPANION</text>
+  <text x="38" y="291" fill="#F7F4FF" font-size="14" font-weight="700" letter-spacing="1.8">WORKSHOP COMPANIONS</text>
+  <text x="922" y="291" fill="#8290B8" font-size="11" text-anchor="end">WEEKLY BRIGHTNESS IS NORMALIZED PER COMPANION</text>
 
-  <text x="38" y="315" fill="#2D8CFF" font-size="11" font-weight="700">CODEX</text>
-  <text x="922" y="315" fill="#AAB7DE" font-size="10" text-anchor="end">{codex["sessions"]} RECORDED SESSIONS · {codex["active_days"]} ACTIVE DAYS · COVERAGE FROM 18 NOV</text>
+  <text x="38" y="315" fill="#2D8CFF" font-size="13" font-weight="700">CODEX</text>
+  <text x="922" y="315" fill="#AAB7DE" font-size="12" text-anchor="end">{codex["sessions"]} RECORDED SESSIONS · {codex["active_days"]} ACTIVE DAYS · COVERAGE FROM 18 NOV</text>
 {companion_rail("codex", 324)}
 
-  <text x="38" y="357" fill="#C04CFF" font-size="11" font-weight="700">CLAUDE</text>
-  <text x="922" y="357" fill="#AAB7DE" font-size="10" text-anchor="end">{claude["sessions"]} RECORDED SESSIONS · {claude["active_days"]} ACTIVE DAYS · COVERAGE FROM 23 JUN</text>
+  <text x="38" y="357" fill="#C04CFF" font-size="13" font-weight="700">CLAUDE</text>
+  <text x="922" y="357" fill="#AAB7DE" font-size="12" text-anchor="end">{claude["sessions"]} RECORDED SESSIONS · {claude["active_days"]} ACTIVE DAYS · COVERAGE FROM 23 JUN</text>
 {companion_rail("claude", 366)}
 
   <path d="M38 397H420L432 388L444 406L456 394H922" fill="none" stroke="url(#signal)" stroke-width="1.5" opacity="0.7"/>
   <rect x="423" y="384" width="116" height="25" rx="12" fill="#0B0D27" stroke="#FFC857" stroke-opacity="0.75"/>
-  <text x="481" y="400" fill="#FFC857" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="1.4">WEBI DIRECTS</text>
-  <text x="38" y="419" fill="#8290B8" font-size="9">PUBLIC PROFILE + LOCAL HISTORY METADATA · AGGREGATE COUNTS ONLY · ASSISTANT SESSIONS ARE NOT GITHUB CONTRIBUTIONS</text>
+  <text x="481" y="400" fill="#FFC857" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1.4">WEBI DIRECTS</text>
+  <text x="38" y="419" fill="#AAB7DE" font-size="11">AGGREGATE METADATA · RECORDED SESSIONS ≠ GITHUB CONTRIBUTIONS</text>
 </svg>
 '''
 

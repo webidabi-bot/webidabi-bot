@@ -7,17 +7,20 @@
 <p align="center">
   <img src="assets/aios-heartbeat.svg" alt="AIOS Heartbeat: a 365-day public GitHub contribution calendar with separate aggregate activity rails for recorded Codex and Claude sessions." width="100%">
 </p>
-<p align="center"><sub>Public GitHub pulse + aggregate local-history metadata · assistant sessions are not GitHub contributions · snapshot 29 November 2026 at 22:56 UTC</sub></p>
-
-<p align="center"><strong>✦ Choose a door ✦</strong></p>
 <p align="center">
-  <a href="#explore-systems">🧭 Explore systems</a>
+  <sub><strong>Public pulse:</strong> combined logged-out contribution counts; may include anonymized private activity.</sub><br>
+  <sub><strong>Companion rails:</strong> aggregate local-history sessions with different coverage windows; sessions are not GitHub contributions · snapshot 29 November 2026 at 22:56 UTC</sub>
+</p>
+
+<p align="center"><strong>🚪 CHOOSE A DOOR</strong></p>
+<p align="center">
+  <strong><a href="#explore-systems">🧭 Explore systems</a></strong>
   &nbsp;·&nbsp;
-  <a href="#build-and-create">🛠️ Build and create</a>
+  <strong><a href="#build-and-create">🛠️ Build and create</a></strong>
   &nbsp;·&nbsp;
-  <a href="#everyday-utilities">🌍 Everyday utilities</a>
+  <strong><a href="#everyday-utilities">🌍 Everyday utilities</a></strong>
   &nbsp;·&nbsp;
-  <a href="#beyond-the-workshop">🌌 Beyond the workshop</a>
+  <strong><a href="#beyond-the-workshop">🌌 Beyond the workshop</a></strong>
 </p>
 
 ## 🚀 From the workshop
