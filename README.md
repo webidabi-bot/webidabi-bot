@@ -4,26 +4,34 @@
 <p align="center"><strong>Architect of AIOS · Builder of tools · Imagination engine</strong></p>
 <p align="center">Welcome to my workshop: a place for practical tools, curious experiments, and ideas that grow into worlds.</p>
 
+<!-- Contribution graphs will go here after the public/private data split is verified. -->
+
 ## 🚀 From the workshop
 
 These projects began as part of a larger journey building AIOS. Now they’re finding their own feet as independent tools—and there’s more on the way.
 
-### <img src="assets/connection-graph.png" width="40" alt=""> [Connection Graph](https://github.com/webidabi-bot/connection-graph-viewer)
+### 🧭 Explore systems
+
+#### <img src="assets/connection-graph.png" width="40" alt=""> [Connection Graph](https://github.com/webidabi-bot/connection-graph-viewer)
 Turn a JSON file into an interactive map of a system. Search, explore connections, and take a guided tour. [Explore the demo →](https://webidabi-bot.github.io/connection-graph-viewer/)
 
-### <img src="assets/travel-fx.png" width="40" alt=""> [Travel FX](https://github.com/webidabi-bot/travel-fx-app)
-A currency converter and trip wallet to help you understand prices and keep track of spending while traveling. [Try Travel FX →](https://travel-fx.upperarbor1.chatgpt.site)
-
-### <img src="assets/mcp-tool-builder.png" width="40" alt=""> [MCP Tool Builder](https://github.com/webidabi-bot/mcp-tool-builder)
-Sketch MCP tool definitions in your browser and generate Python or TypeScript starter server code. [Open the builder →](https://webidabi-bot.github.io/mcp-tool-builder/)
-
-### <img src="assets/spatial-workbench.png" width="40" alt=""> [Spatial Workbench](https://github.com/webidabi-bot/spatial-workbench)
-Explore and arrange layers in 3D, then save your scene as portable JSON. [Step into the workbench →](https://webidabi-bot.github.io/spatial-workbench/)
-
-### <img src="assets/project-snapshot.png" width="40" alt=""> [Project Snapshot Viewer](https://github.com/webidabi-bot/project-snapshot-viewer)
+#### <img src="assets/project-snapshot.png" width="40" alt=""> [Project Snapshot Viewer](https://github.com/webidabi-bot/project-snapshot-viewer)
 Open a project snapshot and explore its progress, risks, blockers, and next actions in your browser. [Explore a snapshot →](https://webidabi-bot.github.io/project-snapshot-viewer/)
 
-### <img src="assets/site-monitor.png" width="40" alt=""> [Site Monitor](https://github.com/webidabi-bot/site-monitor)
+### 🛠️ Build and create
+
+#### <img src="assets/mcp-tool-builder.png" width="40" alt=""> [MCP Tool Builder](https://github.com/webidabi-bot/mcp-tool-builder)
+Sketch MCP tool definitions in your browser and generate Python or TypeScript starter server code. [Open the builder →](https://webidabi-bot.github.io/mcp-tool-builder/)
+
+#### <img src="assets/spatial-workbench.png" width="40" alt=""> [Spatial Workbench](https://github.com/webidabi-bot/spatial-workbench)
+Explore and arrange layers in 3D, then save your scene as portable JSON. [Step into the workbench →](https://webidabi-bot.github.io/spatial-workbench/)
+
+### 🌍 Everyday utilities
+
+#### <img src="assets/travel-fx.png" width="40" alt=""> [Travel FX](https://github.com/webidabi-bot/travel-fx-app)
+A currency converter and trip wallet to help you understand prices and keep track of spending while traveling. [Try Travel FX →](https://travel-fx.upperarbor1.chatgpt.site)
+
+#### <img src="assets/site-monitor.png" width="40" alt=""> [Site Monitor](https://github.com/webidabi-bot/site-monitor)
 Check a small collection of websites from your own computer and review the results in a local dashboard. [See the demo →](https://webidabi-bot.github.io/site-monitor/)  
 *The demo uses fictional results; real checks run locally.*
 
