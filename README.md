@@ -4,7 +4,10 @@
 <p align="center"><strong>Architect of AIOS · Builder of tools · Imagination engine</strong></p>
 <p align="center">Welcome to my workshop: a place for practical tools, curious experiments, and ideas that grow into worlds.</p>
 
-<!-- Contribution graphs will go here after the public/private data split is verified. -->
+<p align="center">
+  <img src="assets/aios-heartbeat.svg" alt="AIOS Heartbeat: a 365-day public GitHub contribution calendar with separate aggregate activity rails for recorded Codex and Claude sessions." width="100%">
+</p>
+<p align="center"><sub>Public GitHub pulse + aggregate local-history metadata · assistant sessions are not GitHub contributions · snapshot 29 November 2026 at 22:56 UTC</sub></p>
 
 <p align="center"><strong>✦ Choose a door ✦</strong></p>
 <p align="center">
