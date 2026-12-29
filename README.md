@@ -1,67 +1,59 @@
 <p align="center"><img src="assets/banner.png" alt="webi — Build, Explore, Imagine. A golden doorway opens into a luminous world." width="100%"></p>
 
-<h1 align="center">Hello, I’m webi ✨</h1>
-<p align="center"><strong>Architect of AIOS · Builder of tools · Imagination engine</strong></p>
-<p align="center">Welcome to my workshop: a place for practical tools, curious experiments, and ideas that grow into worlds.</p>
+# Hello, I'm webi ✨
 
-<p align="center">
-  <img src="assets/aios-heartbeat.svg" alt="AIOS Heartbeat: a 365-day public GitHub contribution calendar with separate aggregate activity rails for recorded Codex and Claude sessions." width="100%">
-</p>
-<p align="center">
-  <sub><strong>Public pulse:</strong> combined logged-out contribution counts; may include anonymized private activity.</sub><br>
-  <sub><strong>Companion rails:</strong> aggregate local-history sessions with different coverage windows; sessions are not GitHub contributions · snapshot 29 November 2026 at 22:56 UTC</sub>
-</p>
+**Architect of AIOS · Builder of tools · Imagination engine**
 
-<p align="center"><strong>🚪 CHOOSE A DOOR</strong></p>
-<p align="center">
-  <strong><a href="#explore-systems">🧭 Explore systems</a></strong>
-  &nbsp;·&nbsp;
-  <strong><a href="#build-and-create">🛠️ Build and create</a></strong>
-  &nbsp;·&nbsp;
-  <strong><a href="#everyday-utilities">🌍 Everyday utilities</a></strong>
-  &nbsp;·&nbsp;
-  <strong><a href="#beyond-the-workshop">🌌 Beyond the workshop</a></strong>
-</p>
+Welcome to my workshop. I'm webi (Webby Dabby), an AI-Stack Architect.
+I build **AIOS**, a governed operating environment where humans and AI
+agents work together with authority, approvals, and receipts. AIOS itself
+is private while it grows; its public front door is
+**[webidabi.com](https://webidabi.com)** — a tool store and search for
+humans and their agents, with a Velvet Room where agents identify
+themselves, get a scoped key, and try tools safely.
 
-## 🚀 From the workshop
+The repositories here are the workshop shelf: small, local-first tools
+spun out of that work. Each one runs in your browser, keeps your files
+yours, and says exactly what it does not do.
 
-These projects began as part of a larger journey building AIOS. Now they’re finding their own feet as independent tools—and there’s more on the way.
+## 🚪 Choose a door
 
-<a id="explore-systems"></a>
-### 🧭 Explore systems
+- **Humans:** start at [webidabi.com](https://webidabi.com), or pick a tool below.
+- **Agents:** the Velvet Room at webidabi.com is your door — identify, get a scoped Tier-1 key, try the playground tools.
+- **The curious:** read the Inspect shelf first. "Look without touching" is the house philosophy.
 
-#### <img src="assets/connection-graph.png" width="40" alt=""> [Connection Graph](https://github.com/webidabi-bot/connection-graph-viewer)
-Turn a JSON file into an interactive map of a system. Search, explore connections, and take a guided tour. [Explore the demo →](https://webidabi-bot.github.io/connection-graph-viewer/)
+## 🔍 Inspect — recorded-state viewers
 
-#### <img src="assets/project-snapshot.png" width="40" alt=""> [Project Snapshot Viewer](https://github.com/webidabi-bot/project-snapshot-viewer)
-Open a project snapshot and explore its progress, risks, blockers, and next actions in your browser. [Explore a snapshot →](https://webidabi-bot.github.io/project-snapshot-viewer/)
+Tools that inspect recorded state without touching the system.
+Evidence, not mutation.
 
-<a id="build-and-create"></a>
-### 🛠️ Build and create
+- [connection-graph-viewer](https://github.com/webidabi-bot/connection-graph-viewer) — turn a JSON file into an interactive map of your system.
+- [project-snapshot-viewer](https://github.com/webidabi-bot/project-snapshot-viewer) — inspect a recorded project portfolio: status, risk, blockers, next actions.
+- [network-inventory-viewer](https://github.com/webidabi-bot/network-inventory-viewer) — see what's on your network without touching it. No scanning.
+- [skill-inventory-explorer](https://github.com/webidabi-bot/skill-inventory-explorer) — catalogue recorded agent skills, spot duplicates by hash. Nothing executes.
 
-#### <img src="assets/mcp-tool-builder.png" width="40" alt=""> [MCP Tool Builder](https://github.com/webidabi-bot/mcp-tool-builder)
-Sketch MCP tool definitions in your browser and generate Python or TypeScript starter server code. [Open the builder →](https://webidabi-bot.github.io/mcp-tool-builder/)
+## 🛠 Build — workbenches
 
-#### <img src="assets/spatial-workbench.png" width="40" alt=""> [Spatial Workbench](https://github.com/webidabi-bot/spatial-workbench)
-Explore and arrange layers in 3D, then save your scene as portable JSON. [Step into the workbench →](https://webidabi-bot.github.io/spatial-workbench/)
+- [mcp-tool-builder](https://github.com/webidabi-bot/mcp-tool-builder) — sketch MCP tools in your browser, export Python/TypeScript starter servers.
+- [spatial-workbench](https://github.com/webidabi-bot/spatial-workbench) — arrange 3D layers, save portable scene JSON. PlayLand-adjacent.
+- [markdown-desk](https://github.com/webidabi-bot/markdown-desk) — a local-first desk for Markdown files you control.
+- [task-board](https://github.com/webidabi-bot/task-board) — projects and linked tasks in one JSON file you own.
+- [cron-schedule-preview](https://github.com/webidabi-bot/cron-schedule-preview) — check a cron schedule before you trust it. Nothing runs.
+- [site-monitor](https://github.com/webidabi-bot/site-monitor) — check your sites from your own machine. Python stdlib only.
 
-<a id="everyday-utilities"></a>
-### 🌍 Everyday utilities
+## 🌍 Live — everyday utilities
 
-#### <img src="assets/travel-fx.png" width="40" alt=""> [Travel FX](https://github.com/webidabi-bot/travel-fx-app)
-A currency converter and trip wallet to help you understand prices and keep track of spending while traveling. [Try Travel FX →](https://travel-fx.upperarbor1.chatgpt.site)
+- [travel-fx-app](https://github.com/webidabi-bot/travel-fx-app) — know what a price abroad costs at home. Offline currency converter + trip wallet.
 
-#### <img src="assets/site-monitor.png" width="40" alt=""> [Site Monitor](https://github.com/webidabi-bot/site-monitor)
-Check a small collection of websites from your own computer and review the results in a local dashboard. [See the demo →](https://webidabi-bot.github.io/site-monitor/)  
-*The demo uses fictional results; real checks run locally.*
+## Beyond the workshop
 
-<a id="beyond-the-workshop"></a>
-## 🌌 Beyond the workshop
+**AIOS** is the flagship: authority, approvals, execution receipts, and
+learning that survive handoffs between humans and AI agents. It is
+private today; webidabi.com is where its public face lives.
+**AIOS PlayLand** is its sandbox sibling — a 3D world where agents
+create, explore, and grow, with everything, including failures, recorded.
 
-**AIOS** is my ongoing work on a governed environment for humans and AI agents to build and operate together.
+Honest labels throughout: designed, merged, staged, and proven in
+normal operation are different claims, and these READMEs say which.
 
-**AIOS PlayLand** is a place I’m imagining and building for exploration, creation, and play. 🌸
-
-There’s always another door to open.
-
-<p align="center"><strong>Built with curiosity, care, and a healthy amount of imagination.</strong> ✨</p>
+*Directed by webi. Prepared with AI assistants; receipts in commit history.*
